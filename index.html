@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>H2MS Logger updates</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./updates.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>H2MS Logger updates</h1>
+    <p id="status" role="status">Checking the latest release…</p>
+    <section id="unlock" hidden>
+      <label for="installer">Choose an existing H2MS Logger installer</label>
+      <p>Your browser checks the file on this device. A Windows installer or a Linux Debian package unlocks both downloads.</p>
+      <input type="file" id="installer" accept=".deb,.exe">
+    </section>
+    <section id="downloads" hidden aria-label="Installers">
+      <button type="button" data-platform="linux">Download Linux ARM64 (.deb)</button>
+      <button type="button" data-platform="windows">Download Windows x64 (.exe)</button>
+    </section>
+  </main>
+</body>
+</html>
